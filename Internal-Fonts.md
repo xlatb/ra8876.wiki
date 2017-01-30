@@ -31,7 +31,9 @@ You can select an encoding by giving a second argument to selectInternalFont():
 
 If you're not sure which encoding you want, you probably want Latin 1, which is the default.
 
+The ISO Latin encodings do not define any glyphs for the control chracters in the range 0-31 (0x0-0x1f), so instead they have made the first 32 symbols from the [IBM BIOS character set](https://en.wikipedia.org/wiki/Code_page_437) available in those locations. Note that the `print` and `println` methods will interpret some of these characters, like CR/LF, as control characters. If you really want to display them, you can use the `putChar` or `putChars` methods.
 
+Also, the ISO Latin 1 encoding makes the extra characters from [Windows code page 1252](https://en.wikipedia.org/wiki/Windows-1252) available in the normally-empty 128-159 (0x80-0x9f) range.
 
 ## Scaling
 
