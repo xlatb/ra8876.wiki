@@ -2,17 +2,17 @@
 
 ## Fonts
 
-The RA8876 has three internal fonts available:
+The RA8876 has an internal fixed-width serif font available in three sizes:
 
-| Constant | Width | Height |
+| Size constant | Width | Height |
 |---|---|---|
-| RA8876_FONT_SIZE_8X16 | 8 | 16 |
-| RA8876_FONT_SIZE_12X24 | 12 | 24 |
-| RA8876_FONT_SIZE_16X32 | 16 | 32 |
+| RA8876_FONT_SIZE_16 | 8 | 16 |
+| RA8876_FONT_SIZE_24 | 12 | 24 |
+| RA8876_FONT_SIZE_32 | 16 | 32 |
 
 Use the selectInternalFont() method to select one. For example:
 
-    tft.selectInternalFont(RA8876_FONT_SIZE_8X16);  // Select the 8x16 font
+    tft.selectInternalFont(RA8876_FONT_SIZE_16);  // Select the 8x16 font
 
 ## Character Encodings
 
@@ -27,7 +27,7 @@ There are four 8-bit character encodings available:
 
 You can select an encoding by giving a second argument to selectInternalFont():
 
-    tft.selectInternalFont(RA8876_FONT_SIZE_12X24, RA8876_FONT_ENCODING_8859_5);  // Select 12x24 font with Latin 5 (Cyrillic) encoding
+    tft.selectInternalFont(RA8876_FONT_SIZE_24, RA8876_FONT_ENCODING_8859_5);  // Select 12x24 font with Latin 5 (Cyrillic) encoding
 
 If you're not sure which encoding you want, you probably want Latin 1, which is the default.
 
