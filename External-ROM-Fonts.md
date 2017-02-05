@@ -14,3 +14,21 @@ The RA8876 supports an optional external font ROM chip, which it talks to using 
 | GT20L24F6Y | ? |
 | GT21L24S1W | ? |
 
+## Font families
+
+The fonts in the external ROM chips fall into 4 families:
+
+| Constant | Family |
+|---|---|
+| RA8876_FONT_FAMILY_FIXED | Fixed width |
+| RA8876_FONT_FAMILY_FIXED_BOLD | Fixed width bold |
+| RA8876_FONT_FAMILY_ARIAL | Arial (Sans serif) |
+| RA8876_FONT_FAMILY_TIMES_ROMAN | Times New Roman (Serif) |
+
+## Encodings
+
+Incomplete list of font encodings:
+
+| Constant | Encoding |
+|---|---|
+| RA8876_FONT_ENCODING_8859_1 | ISO Latin 1 |
