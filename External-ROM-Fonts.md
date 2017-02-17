@@ -27,8 +27,30 @@ The fonts in the external ROM chips fall into 4 families:
 
 ## Encodings
 
-Incomplete list of font encodings:
+List of font encodings:
 
-| Constant | Encoding |
-|---|---|
-| RA8876_FONT_ENCODING_8859_1 | ISO Latin 1 |
+| Family | Constant | Encoding |
+|---|---|---|
+| ASCII | RA8876_FONT_ENCODING_ASCII | ASCII |
+| Unicode | RA8876_FONT_ENCODING_UNICODE | Unicode (UCS-2?) |
+| ISO 8859 | RA8876_FONT_ENCODING_8859_1 | ISO 8859-1 (Latin 1) |
+|| RA8876_FONT_ENCODING_8859_2 | ISO 8859-2 (Latin 2: Eastern European) |
+|| RA8876_FONT_ENCODING_8859_3 | ISO 8859-3 (Latin 3: South European) |
+|| RA8876_FONT_ENCODING_8859_4 | ISO 8859-4 (Latin 4: Northern European) |
+|| RA8876_FONT_ENCODING_8859_5 | ISO 8859-5 (Latin/Cyrillic) |
+|| RA8876_FONT_ENCODING_8859_7 | ISO 8859-7 (Latin/Greek) |
+|| RA8876_FONT_ENCODING_8859_8 | ISO 8859-8 (Latin/Hebrew) |
+|| RA8876_FONT_ENCODING_8859_9 | ISO 8859-9 (Latin 5: Turkish) |
+|| RA8876_FONT_ENCODING_8859_10 | ISO 8859-10 (Latin 6: Nordic) |
+|| RA8876_FONT_ENCODING_8859_11 | ISO 8859-11 (Latin/Thai) |
+|| RA8876_FONT_ENCODING_8859_13 | ISO 8859-13 (Latin 7: Baltic Rim) |
+|| RA8876_FONT_ENCODING_8859_14 | ISO 8859-14 (Latin 8: Celtic) |
+|| RA8876_FONT_ENCODING_8859_15 | ISO 8859-15 (Latin 9: Western European) |
+|| RA8876_FONT_ENCODING_8859_16 | ISO 8859-16 (Latin 10: South-Eastern European) |
+|Chinese| RA8876_FONT_ENCODING_GB2312 | GB2312 (Simplified Chinese) |
+|| RA8876_FONT_ENCODING_GB18030 | GB12345/GB18030 (Chinese) |
+|| RA8876_FONT_ENCODING_BIG5 | Big5 (Traditional Chinese) |
+|Japanese| RA8876_FONT_ENCODING_UNIJAPAN | "Uni-Japanese" |
+|| RA8876_FONT_ENCODING_JIS0208 | JIS X 0208 |
+|Other| RA8876_FONT_ENCODING_LGCATH | Latin/Green/Cyrillic/Thai/Hebrew |
+
