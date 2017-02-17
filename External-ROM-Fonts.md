@@ -1,22 +1,26 @@
 # External ROM Fonts
 
-The RA8876 supports an optional external font ROM chip, which it talks to using an SPI interface.
+The RA8876 directly supports optional external font ROM chips which are manufactured by a company called Genitop. It talks to these chips over an SPI interface.
+
+These chips contain many fonts, but the RA8876 is only able to use a subset of them. One limitation is that the RA8876 can only use fonts that are 16, 24, or 32 pixels tall.
 
 ## ROM chips
 
-| Chip | ER part no |
-|---|---|
-| GT21L16T1W | [ER3300-1](http://www.buydisplay.com/default/font-chip-font-ic-er3300-1-supports-gb12345-big5-ascii-unicode-sop8) |
-| GT30L16U2W | [ER3301-1](http://www.buydisplay.com/default/font-chip-ic-er3301-1-contains-chinese-ascii-150-countries-character) |
-| GT30L24T3Y | [ER3303-1](http://www.buydisplay.com/default/font-chip-ic-er3303-1-contains-gb2312-gb12345-big-5-chinese-ascii) |
-| GT30L24M1Z | ER3302-1 |
-| GT30L32S4W | [ER3304-1](http://www.buydisplay.com/default/font-chip-ic-er3304-1-supports-varifed-dot-matrix-chinese-font-ascii) |
-| GT20L24F6Y | ? |
-| GT21L24S1W | ? |
+The chips that the RA8876 knows how to talk to are:
+
+| Chip | Constant | ER part no |
+|---|---|---|
+| GT21L16T1W | RA8876_FONT_ROM_GT21L16T1W | [ER3300-1](http://www.buydisplay.com/default/font-chip-font-ic-er3300-1-supports-gb12345-big5-ascii-unicode-sop8) |
+| GT30L16U2W | RA8876_FONT_ROM_GT30L16U2W | [ER3301-1](http://www.buydisplay.com/default/font-chip-ic-er3301-1-contains-chinese-ascii-150-countries-character) |
+| GT30L24T3Y | RA8876_FONT_ROM_GT30L24T3Y | [ER3303-1](http://www.buydisplay.com/default/font-chip-ic-er3303-1-contains-gb2312-gb12345-big-5-chinese-ascii) |
+| GT30L24M1Z | RA8876_FONT_ROM_GT30L24M1Z | ER3302-1 |
+| GT30L32S4W | RA8876_FONT_ROM_GT30L32S4W | [ER3304-1](http://www.buydisplay.com/default/font-chip-ic-er3304-1-supports-varifed-dot-matrix-chinese-font-ascii) |
+| GT20L24F6Y | RA8876_FONT_ROM_GT20L24F6Y | ? |
+| GT21L24S1W | RA8876_FONT_ROM_GT21L24S1W | ? |
 
 ## Font families
 
-The fonts in the external ROM chips fall into 4 families:
+The supported fonts in the external ROM chips fall into 4 families:
 
 | Constant | Family |
 |---|---|
@@ -52,5 +56,22 @@ List of font encodings:
 || RA8876_FONT_ENCODING_BIG5 | Big5 (Traditional Chinese) |
 |Japanese| RA8876_FONT_ENCODING_UNIJAPAN | "Uni-Japanese" |
 || RA8876_FONT_ENCODING_JIS0208 | JIS X 0208 |
-|Other| RA8876_FONT_ENCODING_LGCATH | Latin/Green/Cyrillic/Arabic/Thai/Hebrew |
+|Other| RA8876_FONT_ENCODING_LGCATH | Latin / Greek / Cyrillic / Arabic / Thai / Hebrew |
 
+## API
+
+### initExternalFontRom()
+
+Before any external ROM fonts are used, you must call the `initExternalFontRom()` method to tell the RA8876 which SPI interface the font chip is connected to (0 or 1) and which font chip it is (one of the constants above). For example:
+
+    tft.initExternalFontRom(0, RA8876_FONT_ROM_GT30L16U2W);  // GT30L16U2W connected to SPI interface 0
+
+You need only do this once, after initializing the RA8876.
+
+### selectExternalFont()
+
+After you have initialized the font ROM, you can call the `selectExternalFont()` method to choose a font. The arguments are the font family, the font size, and the font encoding. For example:
+
+    tft.selectExternalFont(RA8876_FONT_FAMILY_FIXED, RA8876_FONT_SIZE_16, RA8876_FONT_ENCODING_ASCII);
+
+Once the font ROM is initialized and a font selected, you can use the normal text handling methods, such as `setTextScale()`, `setTextColor()`, and `println()`.
