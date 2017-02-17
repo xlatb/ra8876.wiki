@@ -52,5 +52,5 @@ List of font encodings:
 || RA8876_FONT_ENCODING_BIG5 | Big5 (Traditional Chinese) |
 |Japanese| RA8876_FONT_ENCODING_UNIJAPAN | "Uni-Japanese" |
 || RA8876_FONT_ENCODING_JIS0208 | JIS X 0208 |
-|Other| RA8876_FONT_ENCODING_LGCATH | Latin/Green/Cyrillic/Thai/Hebrew |
+|Other| RA8876_FONT_ENCODING_LGCATH | Latin/Green/Cyrillic/Arabic/Thai/Hebrew |
 
