@@ -27,7 +27,7 @@ The supported fonts in the external ROM chips fall into 4 families:
 | RA8876_FONT_FAMILY_FIXED | Fixed width |
 | RA8876_FONT_FAMILY_FIXED_BOLD | Fixed width bold |
 | RA8876_FONT_FAMILY_ARIAL | Arial (Sans serif) |
-| RA8876_FONT_FAMILY_TIMES_ROMAN | Times New Roman (Serif) |
+| RA8876_FONT_FAMILY_TIMES | Times New Roman (Serif) |
 
 ## Encodings
 
