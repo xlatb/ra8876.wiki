@@ -6,10 +6,10 @@ The following table details the known fonts that the RA8876 can use from this ch
 
 Note that the "range" column just gives the minimum and maximum supported character. Not every character within the stated range will necessarily be available.
 
-| Note | Family | Height | Width | Encoding | Range (hex) |
+| Note | Family | Width | Height | Encoding | Range (hex) |
 |---|---|---|---|---|---|
-|| FIXED | 16 | 8 | ASCII | 20-7F |
-|[1](#note-1) | FIXED | 16 | 15 | GB2312 | A1A1-F7FE |
+|| FIXED | 8 | 16 | ASCII | 20-7F |
+|[1](#note-1) | FIXED | 15 | 16 | GB2312 | A1A1-F7FE |
 ||||| GB12345 | A140-F9A9 |
 ||||| BIG5 | A140-F9DC |
 ||||| UNICODE | 00A0-FF50 |
@@ -17,8 +17,8 @@ Note that the "range" column just gives the minimum and maximum supported charac
 ||||| GB12345 | A140-F9A9 |
 ||||| BIG5 | A140-F9DC |
 ||||| UNICODE | 00A0-FF50 |
-|| ARIAL | 16 | varies | ASCII | 20-7F |
-|| ARIAL | 24 | varies | ASCII | 20-7F |
+|| ARIAL | varies | 16 | ASCII | 20-7F |
+|| ARIAL | varies | 24 | ASCII | 20-7F |
 
 ## Notes
 
