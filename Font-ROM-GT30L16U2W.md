@@ -19,7 +19,7 @@ Note that the "range" column just gives the minimum and maximum supported charac
 | Cyrillic | ARIAL | varies | 16 | UNICODE | 0400-04F9 |
 | Arabian | ARIAL | varies | 16 | UNICODE | 0600-06F9 |
 | Arabian [1](#note-1) | ARIAL | varies | 16 | ? | B000-B1F1 |
-|| ROMAN | varies | 16 | ASCII | 20-7F |
+|| TIMES | varies | 16 | ASCII | 20-7F |
 | Symbol [2](#note-2) | ? | 8 | 16 | GB2312 | ACA1-ACDF |
 
 ## Notes
