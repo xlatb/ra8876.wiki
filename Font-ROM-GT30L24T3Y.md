@@ -2,7 +2,9 @@
 
 This chip is also known as ER3303-1.
 
-The following details the known fonts that the RA8876 can use from this chip:
+The following table details the known fonts that the RA8876 can use from this chip.
+
+Note that the "range" column just gives the minimum and maximum supported character. Not every character within the stated range will necessarily be available.
 
 | Note | Family | Height | Width | Encoding | Range (hex) |
 |---|---|---|---|---|---|
