@@ -20,7 +20,7 @@ Note that the "range" column just gives the minimum and maximum supported charac
 | Arabian | ARIAL | varies | 16 | UNICODE | 0600-06F9 |
 | Arabian [1](#note-1) | ARIAL | varies | 16 | ? | B000-B1F1 |
 || ROMAN | varies | 16 | ASCII | 20-7F |
-| Symbol [2](#note-2) | ? | 8 | 16 | ? | ACA1-ACDF |
+| Symbol [2](#note-2) | ? | 8 | 16 | GB2312 | ACA1-ACDF |
 
 ## Notes
 
@@ -30,5 +30,5 @@ Called "Arabian extendable", custom character set.
 
 ### Note 2
 
-Looks like a custom character set of 64 symbols. The first 32 characters here match the first 32 of the [IBM BIOS character set](https://en.wikipedia.org/wiki/Code_page_437). The next 16 are icons for mobile devices (signal strength, battery, volume). The last 16 are math and currency symbols.
+Although the encoding is GB2312, this looks like a custom character set of 64 symbols. The first 32 characters here match the first 32 of the [IBM BIOS character set](https://en.wikipedia.org/wiki/Code_page_437). The next 16 are icons for mobile devices (signal strength, battery, volume). The last 16 are math and currency symbols.
 
