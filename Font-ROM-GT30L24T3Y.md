@@ -22,6 +22,6 @@ The following details the known fonts that the RA8876 can use from this chip:
 
 ### Note 1
 
-This is a Chinese font, and is not great for use with Latin. There is a Unicode encoding, but it does not cover the ASCII range. It does include the [fullwidth forms](https://en.wikipedia.org/wiki/Halfwidth_and_fullwidth_forms) of the ASCII characters, which can be used as a workaround.
+This is a Chinese font, and is not great for use with Latin text. There is a Unicode encoding, but it does not cover the ASCII range. It does include the [fullwidth forms](https://en.wikipedia.org/wiki/Halfwidth_and_fullwidth_forms) of the ASCII characters, which can be used as a workaround.
 
 
