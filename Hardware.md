@@ -6,6 +6,8 @@ Note that I am not affiliated with any company listed below. There are only prod
 
 This display module is a 10.1" panel with 1024x600 resolution using an RA8876 graphics chip. It is probably the best option if you have a 3.3V microcontroller that is not shaped like a classic Arduino.
 
+The amount of SDRAM does not seem to be advertized, but mine came with a 128 mebibits (16 mebibytes) of SDRAM. The chip was a Winbond W9812G6KH-6.
+
 You can find this product [here](http://www.buydisplay.com/default/serial-spi-i2c-10-1-inch-tft-lcd-module-dislay-w-ra8876-optl-touch-panel).
 
 ## EastRising/Buydisplay ER-TFTM101-1-4125
