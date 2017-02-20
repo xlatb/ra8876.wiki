@@ -18,6 +18,15 @@ The chips that the RA8876 knows how to talk to are:
 | GT20L24F6Y | RA8876_FONT_ROM_GT20L24F6Y | ? |
 | GT21L24S1W | RA8876_FONT_ROM_GT21L24S1W | ? |
 
+The part numbers apparently follow the format: GTppLhhcba
+
+* pp indicates the package type (20 = SOT23-6, 21 = SOP-8, 30 = SOP-8-B)
+* L indicates low voltage (3.3V)
+* hh indicates the height of the tallest included font
+* c indicates the most prominent character set (S = GB2312, M = GB18030, U = Unicode, T = BIG5, F = Foreign Unicode and ISO-8859)
+* b indicates "number of library blocks"
+* a indicates character arrangement
+
 ## Font families
 
 The supported fonts in the external ROM chips fall into 4 families:
