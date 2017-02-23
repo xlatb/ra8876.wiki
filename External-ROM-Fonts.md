@@ -10,7 +10,7 @@ The chips that the RA8876 knows how to talk to are:
 
 | Chip | Constant | ER part no |
 |---|---|---|
-| GT21L16T1W | RA8876_FONT_ROM_GT21L16T1W | [ER3300-1](http://www.buydisplay.com/default/font-chip-font-ic-er3300-1-supports-gb12345-big5-ascii-unicode-sop8) |
+| [GT21L16T1W](Font ROM GT21L16T1W) | RA8876_FONT_ROM_GT21L16T1W | [ER3300-1](http://www.buydisplay.com/default/font-chip-font-ic-er3300-1-supports-gb12345-big5-ascii-unicode-sop8) |
 | [GT30L16U2W](Font ROM GT30L16U2W) | RA8876_FONT_ROM_GT30L16U2W | [ER3301-1](http://www.buydisplay.com/default/font-chip-ic-er3301-1-contains-chinese-ascii-150-countries-character) |
 | [GT30L24T3Y](Font ROM GT30L24T3Y) | RA8876_FONT_ROM_GT30L24T3Y | [ER3303-1](http://www.buydisplay.com/default/font-chip-ic-er3303-1-contains-gb2312-gb12345-big-5-chinese-ascii) |
 | GT30L24M1Z | RA8876_FONT_ROM_GT30L24M1Z | ER3302-1 |
