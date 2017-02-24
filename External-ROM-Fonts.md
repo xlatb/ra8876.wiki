@@ -15,7 +15,7 @@ The chips that the RA8876 knows how to talk to are:
 | [GT30L24T3Y](Font ROM GT30L24T3Y) | RA8876_FONT_ROM_GT30L24T3Y | [ER3303-1](http://www.buydisplay.com/default/font-chip-ic-er3303-1-contains-gb2312-gb12345-big-5-chinese-ascii) |
 | [GT30L24M1Z](Font ROM GT30L24M1Z) | RA8876_FONT_ROM_GT30L24M1Z | ER3302-1 |
 | [GT30L32S4W](Font ROM GT30L32S4W) | RA8876_FONT_ROM_GT30L32S4W | [ER3304-1](http://www.buydisplay.com/default/font-chip-ic-er3304-1-supports-varifed-dot-matrix-chinese-font-ascii) |
-| GT20L24F6Y | RA8876_FONT_ROM_GT20L24F6Y | ? |
+| [GT20L24F6Y](Font ROM GT20L24F6Y) | RA8876_FONT_ROM_GT20L24F6Y | ? |
 | GT21L24S1W | RA8876_FONT_ROM_GT21L24S1W | ? |
 
 The part numbers apparently follow the format: GTppLhhcba
