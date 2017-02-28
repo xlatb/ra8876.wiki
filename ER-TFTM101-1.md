@@ -1,6 +1,6 @@
-## Details
+## Summary
 
-This display module is a 10.1" panel with 1024x600 resolution using an RA8876 graphics chip.
+The ER-TFTM101-1 display module is a 10.1" panel with 1024x600 resolution attached to a controller board that has an RA8876 graphics chip.
 
 The amount of SDRAM does not seem to be advertized, but mine came with a 128 mebibits (16 mebibytes) of SDRAM. The SDRAM chip was a Winbond W9812G6KH-6.
 
@@ -38,5 +38,5 @@ You talk to the display via the large 2x20 connector marked JP1:
 |VDD|37|38|VDD|
 |GND|39|40|GND|
 
-The elided pins in the middle (15 through 30) are unused when using an SPI interface.
+Pins 15 through 30, which were left off the table above, are unused when using an SPI interface.
 
