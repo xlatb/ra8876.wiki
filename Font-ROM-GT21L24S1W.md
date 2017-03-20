@@ -4,10 +4,10 @@ Note that the "range" column just gives the minimum and maximum supported charac
 
 | Note | Family | Width | Height | Encoding | Range (hex) |
 |---|---|---|---|---|---|
-|| FIXED | 12 | 24 | ASCII | 20-7F |
-|[1](#Note 1)| FIXED | 24 | 24 | GB2312 | ? |
-|[2](#Note 2)| FIXED | 12 | 24 | GB2312 | ? |
-|| ARIAL | varies | 24 | ASCII | 20-7F |
+| | FIXED | 12 | 24 | ASCII | 20-7F |
+|[1](#Note-1)| FIXED | 24 | 24 | GB2312 | ? |
+|[2](#Note-2)| FIXED | 12 | 24 | GB2312 | ? |
+| | ARIAL | varies | 24 | ASCII | 20-7F |
 
 ## Notes
 
