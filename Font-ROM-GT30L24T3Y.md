@@ -8,17 +8,17 @@ Note that the "range" column just gives the minimum and maximum supported charac
 
 | Note | Family | Width | Height | Encoding | Range (hex) |
 |---|---|---|---|---|---|
-|| FIXED | 8 | 16 | ASCII | 20-7F |
+| | FIXED | 8 | 16 | ASCII | 20-7F |
 |[1](#note-1) | FIXED | 15 | 16 | GB2312 | A1A1-F7FE |
-||||| GB12345 | A140-F9A9 |
-||||| BIG5 | A140-F9DC |
-||||| UNICODE | 00A0-FF50 |
+| | | | | GB12345 | A140-F9A9 |
+| | | | | BIG5 | A140-F9DC |
+| | | | | UNICODE | 00A0-FF50 |
 |[1](#note-1) | FIXED | 24 | 24 | GB2312 | A1A1-F7FE |
-||||| GB12345 | A140-F9A9 |
-||||| BIG5 | A140-F9DC |
-||||| UNICODE | 00A0-FF50 |
-|| ARIAL | varies | 16 | ASCII | 20-7F |
-|| ARIAL | varies | 24 | ASCII | 20-7F |
+| | | | | GB12345 | A140-F9A9 |
+| | | | | BIG5 | A140-F9DC |
+| | | | | UNICODE | 00A0-FF50 |
+| | ARIAL | varies | 16 | ASCII | 20-7F |
+| | ARIAL | varies | 24 | ASCII | 20-7F |
 
 ## Notes
 
