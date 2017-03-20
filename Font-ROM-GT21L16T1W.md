@@ -6,15 +6,15 @@ Note that the "range" column just gives the minimum and maximum supported charac
 
 | Note | Family | Width | Height | Encoding | Range (hex) |
 |---|---|---|---|---|---|
-|| FIXED | 8 | 16 | ASCII | 20-7F |
+| | FIXED | 8 | 16 | ASCII | 20-7F |
 |Latin| FIXED | 8 | 16 | ? | ? |
 |Greek| FIXED | 8 | 16 | ? | ? |
 |Cyrillic| FIXED | 8 | 16 | ? | ? |
-|| FIXED | 15 | 16 | GB12345 | A1A1-F9A9 |
-||||| BIG5 | A140-C67E |
-||||| JIS0208 | 0101-8794 |
-|[1](#Note-1)|||| UNIJAPAN? | A0-FF50 |
-|| FIXED_BOLD | 8 | 16 | ASCII | ? |
+| | FIXED | 15 | 16 | GB12345 | A1A1-F9A9 |
+| | | | | BIG5 | A140-C67E |
+| | | | | JIS0208 | 0101-8794 |
+|[1](#Note-1)| | | | UNIJAPAN? | A0-FF50 |
+| | FIXED_BOLD | 8 | 16 | ASCII | ? |
 |Latin| ARIAL | varies | 16 | ? | ? |
 |Greek| ARIAL | varies | 16 | ? | ? |
 |Cyrillic| ARIAL | varies | 16 | ? | ? |
