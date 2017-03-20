@@ -31,7 +31,7 @@ You talk to the display via the large 2x20 connector marked JP1:
 |NC|9|10|NC|
 |#RESET|11|12|NC|
 |GND|13|14|LITE|
-||…|…||
+| |…|…| |
 |GND|31|32|TP #CS|
 |TP #PEN|33|34|TP MOSI|
 |TP SCLK|35|36|TP MISO|
