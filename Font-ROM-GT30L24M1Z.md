@@ -6,11 +6,11 @@ Note that the "range" column just gives the minimum and maximum supported charac
 
 | Note | Family | Width | Height | Encoding | Range (hex) |
 |---|---|---|---|---|---|
-|| FIXED | 12 | 24 | ASCII | 20-7F |
+| | FIXED | 12 | 24 | ASCII | 20-7F |
 |[1](Note-1)| FIXED | 24 | 24 | GB18030 | ? |
 |[2](Note-2)| FIXED | 12 | 24 | GB2312 | AAA1~ABC0 |
-|| ARIAL | varies | 24 | ASCII | 20-7F |
-|| TIMES | varies | 24 | ASCII | 20-7F |
+| | ARIAL | varies | 24 | ASCII | 20-7F |
+| | TIMES | varies | 24 | ASCII | 20-7F |
 
 ## Notes
 
