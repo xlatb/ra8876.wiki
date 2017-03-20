@@ -4,7 +4,7 @@ Note that the "range" column just gives the minimum and maximum supported charac
 
 | Note | Family | Width | Height | Encoding | Range (hex) |
 |---|---|---|---|---|---|
-|| FIXED | 8 | 16 | ASCII | 20-7F |
+| | FIXED | 8 | 16 | ASCII | 20-7F |
 |Latin| FIXED | 8 | 16 | 8859_* | ? |
 |Latin| FIXED | 8 | 16 | ? | ? |
 |Greek|||||?|
@@ -14,12 +14,12 @@ Note that the "range" column just gives the minimum and maximum supported charac
 |Latin| FIXED | 12 | 24 | ? | ? |
 |Greek|||||?|
 |Cyrillic|||||?|
-|| FIXED_BOLD | 8 | 16 | ASCII | 20-7F |
-|| ARIAL | varies | 16 | ASCII | 20-7F |
-|| ARIAL | varies | 24 | ASCII | 20-7F |
+| | FIXED_BOLD | 8 | 16 | ASCII | 20-7F |
+| | ARIAL | varies | 16 | ASCII | 20-7F |
+| | ARIAL | varies | 24 | ASCII | 20-7F |
 |Arabian| ARIAL | varies | 16| ? | ? |
 |Latin|||||?|
 |Greek|||||?|
 |Cyrillic|||||?|
 |Arabian| ARIAL | varies | 24| ? | ? |
-|| TIMES | varies | 16 | ASCII | 20-7F |
+| | TIMES | varies | 16 | ASCII | 20-7F |
