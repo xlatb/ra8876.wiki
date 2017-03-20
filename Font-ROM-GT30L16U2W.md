@@ -8,18 +8,18 @@ Note that the "range" column just gives the minimum and maximum supported charac
 
 | Note | Family | Width | Height | Encoding | Range (hex) |
 |---|---|---|---|---|---|
-|| FIXED | 8 | 16 | ASCII | 20-7F |
-|| FIXED | 15 | 16 | UNICODE | ? |
+| | FIXED | 8 | 16 | ASCII | 20-7F |
+| | FIXED | 15 | 16 | UNICODE | ? |
 | Latin | FIXED | 8 | 16 | UNICODE | 00A0-0217 |
 | Greek | FIXED | 8 | 16 | UNICODE | 0370-03CF |
 | Cyrillic | FIXED | 8 | 16 | UNICODE | 0400-04F9 |
-|| ARIAL | varies | 16 | ASCII | 20-7F |
+| | ARIAL | varies | 16 | ASCII | 20-7F |
 | Latin | ARIAL | varies | 16 | UNICODE | 00A0-0217 |
 | Greek | ARIAL | varies | 16 | UNICODE | 0370-03CF |
 | Cyrillic | ARIAL | varies | 16 | UNICODE | 0400-04F9 |
 | Arabian | ARIAL | varies | 16 | UNICODE | 0600-06F9 |
 | Arabian [1](#note-1) | ARIAL | varies | 16 | ? | B000-B1F1 |
-|| TIMES | varies | 16 | ASCII | 20-7F |
+| | TIMES | varies | 16 | ASCII | 20-7F |
 | Symbol [2](#note-2) | ? | 8 | 16 | GB2312 | ACA1-ACDF |
 
 ## Notes
