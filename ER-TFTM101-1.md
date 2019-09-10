@@ -14,7 +14,7 @@ There are several customization options you can select when ordering:
 2. Power Supply: I chose 3.3V.
 3. Touch Panel: There is only one option, for a resistive touch panel. Is it possible to select no touch panel?
 4. MicroSD Card Interface: You probably also want to select "Pin Header Connection" here.
-5. Font Chip: There are 4 available [font chips](External ROM Fonts) that you can choose from. If you want Unicode for Western/Latin fonts, and you don't mind the maximum 16 pixel height, then ER3301-1 is not a bad choice. If you want larger fonts and you don't mind being limited to ASCII, then ER3304-1 is not a bad choice.
+5. Font Chip: There are 4 available [font chips](External-ROM-Fonts) that you can choose from. If you want Unicode for Western/Latin fonts, and you don't mind the maximum 16 pixel height, then [ER3301-1](Font-ROM-GT30L16U2W) is not a bad choice. If you want larger fonts and you don't mind being limited to ASCII, then [ER3304-1](Font-ROM-GT30L32S4W) is not a bad choice.
 
 ## Connections
 
