@@ -21,7 +21,7 @@ Draws a line from (**x1**, **y1**) to (**x2**, **y2**) in the colour **color**.
     void drawRect(int x1, int y1, int x2, int y2, uint16_t color)
     void fillRect(int x1, int y1, int x2, int y2, uint16_t color)
 
-Draws the a rectangle with one corner at (**x1**, **y1**) and the opposite corner at (**x2**, **y2**) in the colour **color**. The **drawRect** method draws only the outline, but the **fillRect** method draws a filled rectangle.
+Draws a rectangle with one corner at (**x1**, **y1**) and the opposite corner at (**x2**, **y2**) in the colour **color**. The **drawRect** method draws only the outline, but the **fillRect** method draws a filled rectangle.
 
     void drawTriangle(int x1, int y1, int x2, int y2, int x3, int y3, uint16_t color)
     void fillTriangle(int x1, int y1, int x2, int y2, int x3, int y3, uint16_t color)
