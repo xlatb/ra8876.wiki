@@ -33,3 +33,10 @@ Draws a triangle where the corners are at coordinates (**x1**, **y1**), (**x2**,
 
 Draws a circle where the centre point is (**x**, **y**), the radius is **radius** and the colour is **color**. The former method draws only the outline, while the latter method draws a filled shape.
 
+# Writing text
+
+After selecting a font, you can write text to the display with the usual `print` and `println` methods.
+
+The RA8876 has a few built-in fonts that are always available. See [[Internal-Fonts]] for how to select an internal font.
+
+There is also an option for an external font ROM. If you have one connected, see [[External-ROM-Fonts]] for how to select a font from the ROM.
